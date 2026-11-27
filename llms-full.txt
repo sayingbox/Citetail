@@ -1,0 +1,182 @@
+# Citetail
+
+> Citetail is an all-in-one GEO (Generative Engine Optimization), AEO (Answer Engine Optimization) and AI visibility platform. It audits a domain, tracks where a brand is cited across ChatGPT, Claude, Perplexity, Gemini, Copilot and Google AI Overviews, finds the Reddit threads AI models pull from, benchmarks competitors, and gives page-level fixes to win the next citation.
+
+Website: https://www.citetail.com/
+Web app: https://app.citetail.com/login
+Short index: https://www.citetail.com/llms.txt
+
+---
+
+## What Citetail Is
+
+Search traffic is moving inside AI-generated answers. Traditional analytics such as GA4 measure clicks, not whether a page was the source behind an AI answer. Citetail closes that gap: it measures whether a brand's content is the one an AI engine chooses to cite, quote or link back to, shows who is winning instead, and tells the user what to fix.
+
+Problems Citetail addresses:
+- **No visibility into AI citations**: analytics show clicks, not whether your page was the source of an AI answer.
+- **Competitors pull ahead quietly**: if a rival is cited instead of you, there is no alert until their pipeline shows it.
+- **Optimization is guesswork**: classic SEO tactics do not map cleanly onto what makes an LLM quote a page.
+
+AI engines monitored: ChatGPT, Perplexity, Gemini, Claude, Microsoft Copilot, Google AI Overviews.
+
+---
+
+## Core Capabilities
+
+### Domain Analysis
+Audits a domain's AI-readiness: crawlability, schema coverage and structured data, rolled into one AI Visibility Score (updated weekly) with sub-scores such as brand authority, crawlability, content depth and structured data. Shows what to fix before chasing individual citations.
+
+### AI Visibility Score
+One score for the whole brand that rolls up how often and how prominently the brand appears across generative and answer engines.
+
+### AI Citation Tracking
+Daily checks across ChatGPT, Perplexity, Gemini, AI Overviews and Copilot on the queries that matter, with page-level attribution (the specific query and page), not domain-level guesses. Reports each tracked query per engine as cited or missing.
+
+### Reddit Finder / Reddit Citation Check
+Reddit is one of the most-cited sources in AI answers. Citetail surfaces the relevant subreddit threads models draw from and flags whether the brand is mentioned in them.
+
+### Content Optimization
+Page-by-page rewrite guidance covering structure, phrasing and schema changes that make a page easier for a model to cite. Gives specific page-level fix recommendations rather than generic advice.
+
+### Competitor Benchmarking
+Side-by-side comparison against competitors by topic, showing which competing page a model chose and what it does structurally that yours does not. Includes weekly share-of-citation trends.
+
+### Sentiment Analysis
+Analyzes the tone of every AI mention (positive, neutral, negative) so a brand knows whether models are recommending it or warning people away.
+
+### PR Tracking
+Monitors press coverage and public mentions of the brand, since today's news often becomes tomorrow's AI-cited source.
+
+### AI Agent
+An agent that flags problems and fixes them: instead of a list of recommendations to act on manually, it can rewrite or patch the specific content issue holding a page back.
+
+### Alerts
+Real-time alerts to Slack or email, for example when a citation is lost or gained or when a page is missing FAQ schema.
+
+---
+
+## How It Works
+
+1. **Connect your domain**: Citetail audits the domain and the topics you care about most (about five minutes to set up).
+2. **We check everything**: every major answer engine, plus the Reddit threads models pull from, is checked daily. No crawlers to configure and no manual prompting.
+3. **Act on what moved**: see gains, losses and the exact content change to make, including from Slack.
+
+---
+
+## GEO: Generative Engine Optimization
+Page: https://www.citetail.com/geo
+
+GEO is the practice of structuring and writing content so large language models (ChatGPT, Gemini, Claude, Perplexity) are more likely to pull from it when composing an answer. Where SEO is built around how crawlers index and rank pages, GEO is built around how generative models retrieve, weigh and synthesize information: clearer topical structure, direct and quotable phrasing, stronger source signals, and content that is easy to extract and attribute.
+
+### Six GEO factors Citetail scores per page
+1. **Content structure and clarity**: clear headings, direct answers near the top, scannable sections.
+2. **Source authority signals**: author bios, citations, original data, outbound references.
+3. **Direct-answer formatting**: definitions, comparisons and step lists phrased the way a model would quote them.
+4. **Structured data and schema**: FAQ, HowTo and Article schema.
+5. **Freshness and updates**: regularly updated pages signal currency.
+6. **Topical depth**: comprehensive coverage rather than thin pages.
+
+### GEO scoring and tracking
+Each page receives a GEO score (updated weekly) with specific fix suggestions, daily citation checks across ChatGPT, Gemini, Claude and Perplexity, and competitor benchmarking.
+
+### GEO FAQ
+**What is Generative Engine Optimization?** The practice of structuring content so it gets surfaced and cited by AI answer engines such as ChatGPT, Perplexity, Gemini and Google AI Overviews, rather than optimizing purely for traditional search rankings.
+
+**How does GEO differ from SEO?** SEO optimizes for ranking in a list of blue links that a user clicks through. GEO optimizes for being quoted or cited directly inside an AI-generated answer, where the user may never visit the site. GEO places more weight on factual clarity, structured data and quotable statements than on backlinks or keyword density.
+
+**What are commonly cited GEO ranking factors?** Relevance to the query, authoritativeness of the source, structured and specific content, freshness, citation frequency across the web, and technical crawlability including structured data markup.
+
+**How do I improve my GEO score?** Publish clear, fact-based content with specific numbers and comparisons, add structured data such as FAQPage and Organization schema, earn citations from authoritative third-party sources, and keep content updated.
+
+**How do I track GEO performance?** Use a tool such as Citetail that monitors where content is cited across AI platforms and benchmarks citation share against competitors over time.
+
+**Do AI answer engines use the same ranking signals as Google Search?** No. They rely more heavily on retrieval-augmented generation, pulling from indexed content and real-time web results, and weigh factual accuracy, source authority and content structure differently from traditional search ranking.
+
+---
+
+## AEO: Answer Engine Optimization
+Page: https://www.citetail.com/aeo
+
+AEO is the practice of structuring web content to appear inside direct-answer surfaces (featured snippets, People Also Ask boxes, AI Overviews, voice assistant replies and chat answers from tools like ChatGPT or Perplexity) rather than standard ranked results. Winning the answer spot means your content is the answer, whether or not anyone clicks through.
+
+### Six AEO signals Citetail scores per page
+1. **Direct-answer eligibility**: a clear, concise answer near the top of the page.
+2. **Featured snippet structure**: definitions, numbered steps and tables formatted for snippet extraction.
+3. **Q&A formatting**: content phrased as the question a user would ask.
+4. **Entity and schema markup**: FAQ and Q&A schema.
+5. **Voice-search phrasing**: natural, conversational phrasing.
+6. **Answer consistency**: the same fact stated the same way across the site.
+
+### AEO tracking
+Featured snippets, AI Overviews and chat answers are tracked separately at query level, with a weekly AEO score per page, rewrite suggestions matched to answer format, answer-share benchmarking by topic, and alerts when an answer spot changes hands.
+
+### AEO FAQ
+**What is Answer Engine Optimization?** Structuring content so it is selected as the direct answer by voice assistants, featured snippets and AI Overviews, rather than just ranking as one of many results.
+
+**How does AEO differ from SEO?** SEO optimizes for ranking in a list of blue links. AEO optimizes for being surfaced as the single direct answer, often with zero clicks. It favors concise, question-matched content over keyword density or backlink volume.
+
+**How does AEO differ from GEO?** GEO focuses on being cited or quoted inside a generative AI answer alongside other sources. AEO focuses more narrowly on being chosen as the single direct answer, where there is typically one winner per query.
+
+**What content formats perform best for AEO?** Short, direct answers near the top of the page, phrased as a person would ask the question; FAQ and HowTo schema; clear H2/H3 questions; concise 40 to 60 word answers.
+
+**How do I improve my AEO score?** Answer questions directly and early, add FAQPage and HowTo structured data, match the phrasing people search or speak, and keep answers concise enough to be read aloud or shown in a snippet.
+
+---
+
+## SEO vs GEO vs AEO
+
+| | SEO | GEO | AEO |
+|---|---|---|---|
+| Full name | Search Engine Optimization | Generative Engine Optimization | Answer Engine Optimization |
+| Optimizes for | Ranking in a list of blue links | Being cited inside an AI-generated answer | Being the direct spoken or short answer |
+| Target platforms | Google, Bing results | ChatGPT, Claude, Gemini, Perplexity | Voice assistants, featured snippets, AI Overviews |
+| Success metric | Rank position, click-through rate | Citation frequency, share of AI answers | Answer selection rate, zero-click visibility |
+| Key levers | Backlinks, keyword density, page speed | Structured data, quotable phrasing, source authority | Concise direct answers, FAQ/HowTo schema, question-matched headings |
+| User outcome | User clicks through | User may never visit your site | User gets the answer, often with no click |
+
+GEO and AEO overlap heavily; Citetail tracks both, with its core focus on getting content cited inside AI-generated answers.
+
+---
+
+## Pricing (as listed on the website)
+Page: https://www.citetail.com/pricing
+
+- **Starter, $49/month**: for a brand AI visibility tracker. 1 domain, 20 tracked queries, weekly citation checks, 6+ AI search engines.
+- **Growth, $99/month** (most popular): for teams tracking more than one topic. 3 domains, 150 tracked queries, daily citation checks on all engines, email alerts.
+- **Pro, $199/month**: for teams actively working GEO into their strategy. 5 domains, 250 tracked queries, competitor benchmarking, Slack and email alerts.
+- **Business, custom**: for agencies and larger content teams. Unlimited domains and tracked queries, API access, dedicated onboarding.
+
+A free report is offered: https://www.citetail.com/pricing
+
+---
+
+## Free Tools
+
+- llms.txt Generator: https://www.citetail.com/tool/llms
+- Sitemap.xml Generator: https://www.citetail.com/tool/sitemap-generator
+- AI Prompt Generator: https://www.citetail.com/tool/prompt-generator
+- FAQ Schema Generator: https://www.citetail.com/tool/faq-schema-generator
+
+## Guides and Research
+
+- The GEO Playbook: https://www.citetail.com/guide/the-geo-playbook
+- Schema Markup Guide: https://www.citetail.com/guide/schema-markup-guide
+- State of AI Citations 2026: https://www.citetail.com/blog/state-of-ai-citations-2026
+- Blog / Research: https://www.citetail.com/blog
+
+## Company and Contact
+
+- About: https://www.citetail.com/about
+- Contact: https://www.citetail.com/contact
+- Careers: https://www.citetail.com/careers
+- Privacy Policy: https://www.citetail.com/privacy
+- Terms of Service: https://www.citetail.com/terms
+- Sitemap: https://www.citetail.com/sitemap.xml
+- LinkedIn: https://linkedin.com/company/citetail
+- X / Twitter: https://twitter.com/citetail
+- YouTube: https://youtube.com/@citetail
+- GitHub: https://github.com/citetail
+- Instagram: https://instagram.com/citetail
+- Discord: https://discord.gg/citetail
+- Reviews: https://sourceforge.net/software/product/Citetail/
+- Product Hunt: https://www.producthunt.com/products/citetail-2
